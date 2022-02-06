@@ -4,4 +4,4 @@
   - It should run linux with RTOS kernel patch 
    - RTOS can't run NVIDIA libraries 
 
-- A computer with GPU to run neural networks if needed
+- A computer with GPU to run neural networks
