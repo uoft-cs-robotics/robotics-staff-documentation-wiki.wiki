@@ -1,0 +1,6 @@
+- 7 micro PCs 
+- 7 alienware Desktops 
+- All machines have been added to the universities DHCP server. Their macaddresses will be listed here 
+- Andrew is trying to setup PXE boot and netboot so that we can replicate one copy of ubuntu to all machines 
+- Firewall to microPC for security reasons 
+- setup wake from LAN 
