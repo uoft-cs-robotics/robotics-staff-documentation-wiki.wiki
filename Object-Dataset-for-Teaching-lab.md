@@ -8,8 +8,12 @@
 | garden water pot| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_gardenwaterpot.jpeg" width="200" height="200" />|
 | cleaner| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_cleaner.jpeg" width="200" height="200" />|
 | paint brush| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_paintbrush.jpeg" width="200" height="200" />|
-| paint brush| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_paintbrush.jpeg" width="200" height="200" />|
-| paint brush| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_paintbrush.jpeg" width="200" height="200" />|
-| paint brush| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_paintbrush.jpeg" width="200" height="200" />|
-| paint brush| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_paintbrush.jpeg" width="200" height="200" />|
-| paint brush| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_paintbrush.jpeg" width="200" height="200" />|
+| chips| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_chipsbox.jpeg" width="200" height="200" />|
+| bleach| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_bleach.jpeg" width="200" height="200" />|
+| tomato soup can| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_tomatosoup.jpeg" width="200" height="200" />|
+| tuna can| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_tunacanm.jpeg" width="200" height="200" />|
+| atomizer| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_atomizer.jpeg" width="200" height="200" />|
+| marker| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_marker.jpeg" width="200" height="200" />|
+| lemon| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_lemon.jpeg" width="200" height="200" />|
+| mustard| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_mustard.jpeg" width="200" height="200" />|
+| glue| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_glue.jpeg" width="200" height="200" />|
