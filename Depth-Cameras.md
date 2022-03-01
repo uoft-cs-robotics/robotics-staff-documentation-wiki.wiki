@@ -6,11 +6,11 @@ Refer images:
 
 D415 sample images:
 
-| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/d415/d415.png" width="300" height="300" />|<img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/d415/d415__.png" width="300" height="300" /> |
+| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/d415/d415.png" width="450" height="450" />|<img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/d415/d415__.png" width="450" height="450" /> |
 
 D435 sample images:
 
-| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/d435/d435.png" width="300" height="300" />|<img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/d435/d435___.png" width="300" height="300" /> |
+| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/d435/d435.png" width="450" height="450" />|<img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/d435/d435___.png" width="450" height="450" /> |
 
 Both cameras depth characteristics: 
 
