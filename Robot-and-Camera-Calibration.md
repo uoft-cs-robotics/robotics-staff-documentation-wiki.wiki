@@ -6,3 +6,7 @@ Florian's suggestions
 - https://github.com/ZacharyTaylor/Camera-to-Arm-Calibration
 - https://github.com/IFL-CAMP/easy_handeye
 - https://github.com/NVlabs/DREAM
+
+
+Simulation of april tags
+- https://github.com/ValerioMa/aruco_description
