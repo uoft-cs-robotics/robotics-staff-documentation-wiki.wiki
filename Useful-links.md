@@ -1,2 +1,6 @@
 - Convert .sdf to .urdf files
     - https://roboy-ik-doc.readthedocs.io/en/latest/pysdf/
+    - https://github.com/ValerioMa/aruco_description
+- Apriltag sim in isaac
+    - https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_apriltag
+    - https://docs.omniverse.nvidia.com/prod_nucleus/prod_nucleus/overview.html
