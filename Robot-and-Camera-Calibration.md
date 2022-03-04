@@ -10,3 +10,6 @@ Florian's suggestions
 
 Simulation of april tags
 - https://github.com/ValerioMa/aruco_description
+
+References:
+- https://programming.vip/docs/5ee2e219e75f3.html
