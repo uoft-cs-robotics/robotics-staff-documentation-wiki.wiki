@@ -14,3 +14,8 @@ Simulation of april tags
 
 References:
 - https://programming.vip/docs/5ee2e219e75f3.html
+
+Notes:
+- Both eye-to-hand and eye-in-hand calibration are solved through a AX = XB problem. 
+- In the eye-to-hand case, 
+    - 
