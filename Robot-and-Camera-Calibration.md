@@ -17,5 +17,4 @@ References:
 
 Notes:
 - Both eye-to-hand and eye-in-hand calibration are solved through a AX = XB problem. 
-- In the eye-to-hand case, 
-    - 
+
