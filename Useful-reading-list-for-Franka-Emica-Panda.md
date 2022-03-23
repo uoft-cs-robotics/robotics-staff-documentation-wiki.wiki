@@ -1,0 +1,2 @@
+- [Peter Corke on Franka Panda kinematics and singularities] (https://petercorke.com/robotics/franka-emika-panda-kinematics-and-singularities/)
+- [Peter Corke on libfranka] (https://petercorke.com/robotics/franka-emika-control-interface-libfranka/)
