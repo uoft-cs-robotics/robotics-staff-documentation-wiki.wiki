@@ -4,3 +4,5 @@
 - Apriltag sim in isaac
     - https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_apriltag
     - https://docs.omniverse.nvidia.com/prod_nucleus/prod_nucleus/overview.html
+- This repo's readme has good info about data collection 
+    - https://github.com/jhu-lcsr/handeye_calib_camodocal
