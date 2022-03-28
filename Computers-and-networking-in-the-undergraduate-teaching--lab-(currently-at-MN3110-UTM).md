@@ -4,7 +4,7 @@
     - RTX 3090 25GB
     - 16GB RAM
     - Ubuntu 20.04
-- All machines have been added to the universities DHCP server.
+- All machines have been added to the university's DHCP server.
     - micro PCs
        - [142.1.200.44] franka_micro_pc_1.students.ads.utm.utoronto.ca (a4bb6d976f6e)
        - [142.1.200.45] franka_micro_pc_2.students.ads.utm.utoronto.ca (a4bb6d96b1f0)
