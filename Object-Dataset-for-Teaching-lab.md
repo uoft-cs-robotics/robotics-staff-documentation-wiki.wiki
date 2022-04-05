@@ -14,10 +14,8 @@
 | tuna can| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_tunacanm.jpeg" width="200" height="200" />|
 | atomizer| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_atomizer.jpeg" width="200" height="200" />|
 | marker| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_marker.jpeg" width="200" height="200" />|
-| __lemon__| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_lemon.jpeg" width="200" height="200" />|
-| __mustard__| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_mustard.jpeg" width="200" height="200" />|
-| loblaws water bottle | <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_glue.jpeg" width="200" height="200" />|
-| plastic hammer| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_glue.jpeg" width="200" height="200" />|
-| plastic mug| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_glue.jpeg" width="200" height="200" />|
-|rope| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_glue.jpeg" width="200" height="200" />|
-| peg in the hole | <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_glue.jpeg" width="200" height="200" />|
+| water bottle | <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_bottle.jpeg" width="200" height="200" />|
+| plastic hammer| checking out options in Amazon|
+| plastic mug| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_mug.jpeg" width="200" height="200" />|
+|rope| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_rope.jpeg" width="200" height="200" />|
+| shape sorter | checking out options in Amazon|
