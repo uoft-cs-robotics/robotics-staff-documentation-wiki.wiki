@@ -7,8 +7,6 @@
 | foam brick| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_foambrick.jpeg" width="200" height="200" />|
 | garden water pot| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_gardenwaterpot.jpeg" width="200" height="200" />|
 | paint brush| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_paintbrush.jpeg" width="200" height="200" />|
-| __chips__| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_chipsbox.jpeg" width="200" height="200" />|
-| bleach| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_bleach.jpeg" width="200" height="200" />|
 | tomato soup can| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_tomatosoup.jpeg" width="200" height="200" />|
 | tuna can| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_tunacanm.jpeg" width="200" height="200" />|
 | atomizer| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/utmlab_atomizer.jpeg" width="200" height="200" />|
