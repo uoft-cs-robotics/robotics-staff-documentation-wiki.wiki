@@ -8,4 +8,5 @@
 
 - Workstation with GPU + nvidia drivers
   - added to its respective microPC so that no pw is required to ssh from workstation to microPC
+- Currently a RGBD camera with vertical mount in an eye-to-hand configuration. 
 
