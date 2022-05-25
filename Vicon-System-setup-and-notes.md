@@ -5,7 +5,9 @@ notes:
 - Workstation: Control of vicon system; calibration, data capture, data management, data reconstruction, basic data editing 
 - Calibration 
     - it is of two types static calibration and dynamic calibration 
-    - static- estimating transformation for base frame. Uses L-frame and Flatcal. Former for body capture and latter for small volumes. (ref: Pg 14)
+    - static- definition of base frame transformation. Uses L-frame and Flatcal. Former for body capture and latter for small volumes. (ref: Pg 14)
+    - dynamic- estimation of relative camera transformations. calibration target is a wand. for different capture volumes, different dimensions of the 
+wand is used. 
 - Markers
     - 25mm-3mm(for face/small objects). 
     - soft hemispherical markers; useful for motion with contacts. 
