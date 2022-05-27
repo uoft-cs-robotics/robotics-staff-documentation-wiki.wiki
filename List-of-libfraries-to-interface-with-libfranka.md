@@ -1,4 +1,3 @@
-- [libfranka](https://github.com/frankaemika/franka_ros)
 - [franka_ros](https://github.com/frankaemika/franka_ros)
 - [franka_py](https://github.com/iamlab-cmu/frankapy)
 - [frankax](https://github.com/pantor/frankx)
