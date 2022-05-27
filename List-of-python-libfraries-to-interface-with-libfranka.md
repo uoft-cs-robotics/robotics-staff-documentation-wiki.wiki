@@ -3,3 +3,4 @@
 - [frankax] (https://github.com/pantor/frankx)
 - [panda_robot] (https://github.com/rvl-lab-utoronto/panda_robot)
 - [perls2] (https://github.com/StanfordVL/perls2)
+- [polymetis](https://github.com/facebookresearch/polymetis)
