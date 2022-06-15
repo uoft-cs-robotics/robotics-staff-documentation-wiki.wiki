@@ -40,6 +40,13 @@ Connections:
 
 
 
+scribbles: 
+* sudo apt-get install ros-melodic-ackermann-msgs \ 
+ros-melodic-realsense2-camera \ 
+ros-melodic-realsense2-description \
+ros-melodic-serial\ 
+ros-melodic-joy \
+ros-melodic-joy-teleop \  
 
 
 links to debug VESC Serial Exception error- 
