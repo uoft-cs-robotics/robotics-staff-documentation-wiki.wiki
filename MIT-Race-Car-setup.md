@@ -1,3 +1,9 @@
+Notes: 
+* Use Jetson SDK manager to flash and install required SDK onto the Jetsons 
+     * You require a host PC to do this, we use PC with 18.04 ubuntu and Jetpack version 4.6.2( to get 18.04 in Jetson)
+     * you can refer to instructions here to install (link)[https://www.clearpathrobotics.com/assets/guides/melodic/husky/jetson_xavier.html]
+
+
 Components: 
 1. Jetson Xavier 
 2. USB bus(Amazon Basics)
