@@ -1,7 +1,16 @@
 Notes: 
 * Use Jetson SDK manager to flash and install required SDK onto the Jetsons 
      * You require a host PC to do this, we use PC with 18.04 ubuntu and Jetpack version 4.6.2( to get 18.04 in Jetson)
-     * you can refer to instructions here to install [link](https://www.clearpathrobotics.com/assets/guides/melodic/husky/jetson_xavier.html)
+     * you can refer to instructions to [here](https://www.clearpathrobotics.com/assets/guides/melodic/husky/jetson_xavier.html) install. 
+* VESC
+     * VESC should blink RED 3 times when booting and then turn to blue 
+     * if it continues to blink RED and the steering servo is powered ON, the battery is pretty drained- charge it to continue using. 
+     * the ACM module for Xavier is already preinstalled, don't have to do install it again (like for TX1/2)
+* Joystick
+     * Refer [here](https://jetsonhacks.com/2018/08/19/racecar-j-ros-teleoperation/) for connecting the bluetooth to Jetson 
+     * If the joystick doesn't show any changes during 'jstest' the module is missing in the Jetson Xavier. 
+           * use [this](https://github.com/jetsonhacks/logitech-f710-module) repo to get logitech F710's module. if the install-module.sh script doesn't work properly, you can manually copy the module from bin/ folder to "/lib/modules/$(uname -r)/kernel/drivers/hid" in the Jetson
+
 
 
 Components: 
