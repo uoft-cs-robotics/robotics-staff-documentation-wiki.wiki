@@ -11,12 +11,14 @@ Components:
 Connections: 
 
 1. USB bus to the Jetson 
+
         1. VESC to the USB bus
         2. IMU 
         3. Joystick Bluetooth module 
         4. Depth camera
 
 2. VESC 
+
         1. micro USB to USB bus 
         2. (Steering) Servo motor
         3. DC motor 
