@@ -23,6 +23,7 @@ Components:
 7. Logitech F710 Joystick 
 8. 2 Batteries- one for motors and one for the Jetson 
 
+
 Connections: 
 
 * 1. USB bus to the Jetson 
@@ -36,20 +37,3 @@ Connections:
   *   2. (Steering) Servo motor
   *   3. (throttle/break)DC motor 
   *   4. battery  
-
-
-
-
-scribbles: 
-* sudo apt-get install ros-melodic-ackermann-msgs \ 
-ros-melodic-realsense2-camera \ 
-ros-melodic-realsense2-description \
-ros-melodic-serial\ 
-ros-melodic-joy \
-ros-melodic-joy-teleop \  
-
-
-links to debug VESC Serial Exception error- 
-
-- https://github.com/openzeka/marc
-- https://mit-racecar.github.io/2017/01/01/faq/
