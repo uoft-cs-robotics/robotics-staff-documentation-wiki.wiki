@@ -44,11 +44,11 @@ Troubleshooting:
 * cannot echo topics running on Jetson on a remote machine 
       * check if their clocks are synchronized: 
 
-         ```
-         ntpdate -q other_computer_ip
-         ```
+```
+ntpdate -q other_computer_ip 
+```
 
 
-for more info, follow answer [here](https://answers.ros.org/question/298821/tf-timeout-with-multiple-machines/)
-
+for more info, follow answer [here](https://answers.ros.org/question/298821/tf-timeout-with-multiple-machines/) 
+also ensure, ROS_IP and ROS_MASTER_URI variables are set in both host and client machines i.e Workstation and Jetson(Racecar)
 
