@@ -47,6 +47,7 @@ Troubleshooting:
          ```
          ntpdate -q other_computer_ip```
 
-         for more info, follow answer [here](https://answers.ros.org/question/298821/tf-timeout-with-multiple-machines/)
+
+for more info, follow answer [here](https://answers.ros.org/question/298821/tf-timeout-with-multiple-machines/)
 
 
