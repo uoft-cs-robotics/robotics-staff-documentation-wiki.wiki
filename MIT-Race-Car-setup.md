@@ -37,3 +37,14 @@ Connections:
   *   2. (Steering) Servo motor
   *   3. (throttle/break)DC motor 
   *   4. battery  
+
+---
+
+Troubleshooting: 
+* cannot echo topics running on Jetson on a remote machine 
+      * check if their clocks are synchronized: 
+         ```
+         ntpdate -q other_computer_ip
+         ```
+
+
