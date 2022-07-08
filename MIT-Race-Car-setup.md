@@ -10,6 +10,18 @@ Notes:
      * Refer [here](https://jetsonhacks.com/2018/08/19/racecar-j-ros-teleoperation/) for connecting the bluetooth to Jetson 
      * If the joystick doesn't show any changes during 'jstest' the module is missing in the Jetson Xavier. 
            * use [this](https://github.com/jetsonhacks/logitech-f710-module) repo to get logitech F710's module. if the install-module.sh script doesn't work properly, you can manually copy the module from bin/ folder to "/lib/modules/$(uname -r)/kernel/drivers/hid" in the Jetson
+* wifi adapter: for TP-link A600
+     * clone wifi driver from this [repo](https://github.com/morrownr/8821au-20210708) and install it.
+     ```
+     cd 
+     git clone https://github.com/morrownr/8821au-20210708
+     cd 8821au-20210708
+     sudo ./remove-driver.sh
+     make clean 
+     make ARCH=arm64 
+     sudo make install
+     ```
+
 
 
 
