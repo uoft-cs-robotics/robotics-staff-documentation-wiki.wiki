@@ -1,0 +1,1 @@
+- [tutorials for slurm by U of Utah](https://youtube.com/playlist?list=PLPPvrxDFPZ41KLWMqqDJuXGs_kV7Juxkw)
