@@ -1,2 +1,3 @@
+- [Slurm for dummies](https://ipgdoc.epfl.ch/doku.php?id=slurm-dummies)
 - [official quick start user guide](https://slurm.schedmd.com/quickstart.html)
 - [tutorials for slurm by U of Utah](https://youtube.com/playlist?list=PLPPvrxDFPZ41KLWMqqDJuXGs_kV7Juxkw)
