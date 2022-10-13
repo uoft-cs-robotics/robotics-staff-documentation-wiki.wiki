@@ -10,4 +10,7 @@ Meeting notes 12/10/22:
 - /project, /scratch, /temp different hierarchies of timed backups
 - research groups should have shared common /dataset directories 
 - sbatch command should say give me n GPUs+nCPUs for x amount of time also save output in specific directories. it should allow selecting one specific robot. 
-- for teaching you get only n = 1 farms but for research n > 1. so we need to look at user groups. 
+- for teaching you get only n = 1 farms but for research n > 1. so we need to look at user groups.
+
+| <img src="https://github.com/uoft-cs-robotics/robotics-staff-documentation-wiki/blob/main/images/slurm.png" width="350" height="250" />| 
+-------------------------------------
