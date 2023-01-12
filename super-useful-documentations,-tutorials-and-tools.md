@@ -1,0 +1,10 @@
+- PCL: https://pcl.readthedocs.io/projects/tutorials/en/latest/index.html
+- opencv: https://docs.opencv.org/3.4/d3/d96/tutorial_basic_geometric_drawing.html 
+   - scroll through the tutorials
+- intel realsense white papers: https://dev.intelrealsense.com/docs/whitepapers
+- 3D processing in python: 
+     - open 3D: http://www.open3d.org/docs/release/introduction.html 
+     - ransac to fit simple objects: https://github.com/leomariga/pyRANSAC-3D
+     - point cloud utils: https://www.fwilliams.info/point-cloud-utils/
+
+
