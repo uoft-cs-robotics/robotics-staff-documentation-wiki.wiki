@@ -1,5 +1,6 @@
 - PCL: https://pcl.readthedocs.io/projects/tutorials/en/latest/index.html
 - opencv: https://docs.opencv.org/3.4/d3/d96/tutorial_basic_geometric_drawing.html 
+   - https://opencv24-python-tutorials.readthedocs.io/en/latest/py_tutorials/py_setup/py_table_of_contents_setup/py_table_of_contents_setup.html
    - scroll through the tutorials
 - intel realsense white papers: https://dev.intelrealsense.com/docs/whitepapers
 - 3D processing in python: 
