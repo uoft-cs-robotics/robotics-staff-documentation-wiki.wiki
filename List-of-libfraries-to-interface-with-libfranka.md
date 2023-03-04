@@ -8,3 +8,8 @@ Franka-Emika Interfaces: [video playlist](https://www.youtube.com/watch?v=yoZ0__
 - [perls2](https://github.com/StanfordVL/perls2)
 - [polymetis](https://github.com/facebookresearch/polymetis)
 - [deoxys](https://github.com/UT-Austin-RPL/deoxys_control/tree/main/deoxys)
+
+-------------
+hardware and software desing of manipulator learning/testing systems: 
+- [MPI trifinger website](https://sites.google.com/view/trifinger/home-page)
+- [MPI trifinger paper](https://arxiv.org/abs/2008.03596)
