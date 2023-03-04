@@ -7,3 +7,4 @@ Franka-Emika Interfaces: [video playlist](https://www.youtube.com/watch?v=yoZ0__
 - [panda_robot](https://github.com/rvl-lab-utoronto/panda_robot)
 - [perls2](https://github.com/StanfordVL/perls2)
 - [polymetis](https://github.com/facebookresearch/polymetis)
+- [deoxys](https://github.com/UT-Austin-RPL/deoxys_control/tree/main/deoxys)
