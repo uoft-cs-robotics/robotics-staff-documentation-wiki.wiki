@@ -1,3 +1,4 @@
+- cere- NLS optimization: http://ceres-solver.org/features.html#
 - PCL tutorials: https://pcl.readthedocs.io/projects/tutorials/en/latest/index.html
 - opencv tutorials: https://docs.opencv.org/3.4/d3/d96/tutorial_basic_geometric_drawing.html 
    - https://opencv24-python-tutorials.readthedocs.io/en/latest/py_tutorials/py_setup/py_table_of_contents_setup/py_table_of_contents_setup.html
