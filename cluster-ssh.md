@@ -1,0 +1,17 @@
+contents of ~/.clusterssh/clusters file: 
+
+# rvl
+#port 2233
+rvl_normal ruthrash@142.1.44.157 ruthrash@142.1.44.163 ruthrash@142.1.44.86 ruthrash@142.1.44.49 ruthrash@142.1.44.55 ruthrash@142.1.44.47 ruthrash@142.1.44.45 ruthrash@142.1.44.34 ruthrash@142.1.44.48 ruthrash@142.1.44.43 
+
+#port 2223 
+rvl_two ruthrash@142.1.44.9 ruthrash@142.1.44.141 
+
+#port 22 
+rvl_3033 142.1.46.249
+
+#tisl 
+tisl  142.1.44.28   142.1.44.64  142.1.44.33  142.1.44.75 142.1.44.65 142.1.44.52 142.1.46.136 142.1.44.119
+
+#crl  
+crl  142.1.46.209 142.1.44.150
