@@ -1,7 +1,8 @@
 - [Slurm for dummies](https://ipgdoc.epfl.ch/doku.php?id=slurm-dummies)
 - [official quick start user guide](https://slurm.schedmd.com/quickstart.html)
 - [tutorials for slurm by U of Utah](https://youtube.com/playlist?list=PLPPvrxDFPZ41KLWMqqDJuXGs_kV7Juxkw)
-
+- [pytorch with slurm scheduling](https://pytorch.org/torchx/main/schedulers/slurm.html)
+- [tensorflow with slurm](https://researchcomputing.princeton.edu/support/knowledge-base/tensorflow)
 ------------------------------------
 Meeting notes 12/10/22:
 - check [video](link goes here) on compute Canada
