@@ -1,4 +1,4 @@
-[code base](https://github.com/Ruthrash/hand2eyecalib)
+[code base](https://github.com/uoft-cs-robotics/robot_system_tools/tree/master/robot_toolkit/robot_arm_algos/src/robot_camera_calibration)
 For eye-to-hand calibration, 
 - attach the calibration target rigidly to the end-effector of the robot. 
 - Move the robot end-effector to different poses and verify if the detection is stable in rviz
