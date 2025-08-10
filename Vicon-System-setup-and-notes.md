@@ -1,3 +1,4 @@
+### more info shared as docs to RVL/Florian [here](https://utoronto-my.sharepoint.com/my?id=%2Fpersonal%2Fruthrash%5Fhari%5Fmail%5Futoronto%5Fca%2FDocuments%2FUTM%2Fvicon&ga=1)
 notes: 
 - Install the "workstation" windows application present in the "OldVicon" repo
 - You would need HASP drivers that can be installed from [here](https://www.vicon.com/software/utilities-and-sdk/sentinal-ldk-hasp4-driver/)
