@@ -1,3 +1,6 @@
+### example of cluster ssh files. IPs might be outdated
+
+
 contents of ~/.clusterssh/clusters file: 
 
 #rvl
